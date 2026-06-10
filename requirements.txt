@@ -1,0 +1,23 @@
+streamlit
+
+
+numpy
+pandas
+
+# Face Recognition
+scikit-learn
+dlib
+face-recognition
+setuptools
+
+supabase
+bcrypt
+
+segno
+pillow
+
+ 
+
+librosa
+resemblyzer
+cmake
